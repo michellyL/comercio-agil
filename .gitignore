@@ -1,1 +1,6 @@
 uploads/
+.idea/
+*.iml
+.vscode/
+node_modules/
+*.log
