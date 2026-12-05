@@ -1,0 +1,8 @@
+/* Base: fonte Inter (a mesma do Figma), reset e cor de fundo */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root { color: #393a32; background: #f8f7f2; font-family: Inter; font-weight: 400, Inter, sans-serif; font-size: 14px; }
+* { box-sizing: border-box; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+body { margin: 0; min-width: 320px; min-height: 100dvh; }
+
